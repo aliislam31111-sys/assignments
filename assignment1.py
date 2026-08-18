@@ -12,3 +12,4 @@ print("50 Delivery fee:",add_delivery_fee)
 print("Grand Total:",final_bill)
 final_bill>1000
 print(final_bill>1000)
+ali
